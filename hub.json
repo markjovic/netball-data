@@ -1,0 +1,14 @@
+{
+  "pages": [
+    {
+      "path": "netball-team/",
+      "title": "Find your child's 2027 team",
+      "description": "Bookmark that shows your child's 2027 Autumn team from your own NetballConnect sign-in"
+    },
+    {
+      "path": "movement.html",
+      "title": "Player movement",
+      "description": "How teams' players moved between grades and seasons"
+    }
+  ]
+}
